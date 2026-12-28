@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Docs: link to the documentation at the top of the README
 - Added note (75d6dee)
 - initial checkin (599ebd0)
 - Initial commit (37ad084)
